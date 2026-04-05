@@ -1,0 +1,10 @@
+name: CombatTag
+version: 1.0
+main: com.smp.combattag.CombatTag
+api-version: '1.21'
+description: Prevents teleporting and kills players who log out during PvP combat.
+commands:
+  combatlog:
+    description: Set the combat tag duration in seconds
+    usage: /<command> <seconds>
+    aliases: [cb]
